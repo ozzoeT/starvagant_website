@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://starvagant.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/"/>
+  </url>
+  <url>
+    <loc>https://starvagant.com/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/"/>
+  </url>
+  <url>
+    <loc>https://starvagant.com/chi-sono.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/chi-sono.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://starvagant.com/en/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/chi-sono.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://starvagant.com/corsi.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/corsi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/courses.html"/>
+  </url>
+  <url>
+    <loc>https://starvagant.com/en/courses.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://starvagant.com/corsi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starvagant.com/en/courses.html"/>
+  </url>
+</urlset>

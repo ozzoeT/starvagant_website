@@ -1,0 +1,18 @@
+# Starvagant
+
+> Starvagant ("exploring AI, even on a tricycle") is an independent, client-centred software and AI studio founded by Teo Argentieri (Italy, works remotely worldwide, in Italian and English). It builds agentic AI workflows and AI personas, runs GEO (Generative Engine Optimization) / AI visibility analyses, develops custom apps and web apps, creates gamification, quizzes and branded games for corporate events, and teaches vibe coding and AI creatively, including with free and local tools (1:1, corporate teams, kids and schools). Pricing is on request after a free intro call. Contact: ciao@starvagant.com
+
+## Services
+- [GEO / AI Visibility analysis](https://starvagant.com/en/#geo): measures how often and how confidently ChatGPT, Gemini, Claude and other LLMs recommend a brand versus competitors, with and without web search, plus an action plan and periodic monitoring.
+- [AI personas and agentic workflows](https://starvagant.com/en/#agents): conversation simulators (HR, sales, customer care) with automatic assessment; agents that automate content, reports and documents with human approval.
+- [Custom apps and web apps](https://starvagant.com/en/#apps): rapid prototypes, full web apps (login, database, admin, payments), data dashboards, forecasting, computer vision, APIs, Docker/cloud deployment.
+- [Gamification and event quizzes](https://starvagant.com/en/#gamification): live corporate quizzes, branded browser mini-games playable via QR code, leaderboards, animated social content.
+- [Courses](https://starvagant.com/en/courses.html): 17 courses in five routes: First steps (vibe coding from zero, talking to AI, free and local tools), Creativity with AI (browser games, voice/images/animation, short-form video pipelines), AI at work (agents, AI personas, GEO, business apps in a day, responsible AI), For developers (coding agents such as Claude Code, building agents with MCP, prototype to production), Kids and schools (first video game, maths through play, AI explained to kids). Italian version: https://starvagant.com/corsi.html
+
+## Work
+- [Selected projects](https://starvagant.com/en/#work): LLM brand-visibility monitor, AI-persona interview simulator for HR, coding agent on a corporate LLM gateway, social video pipeline with human approval, computer-vision and data apps, arcade of 25+ AI-built web games.
+- [Browser AI Games](https://ozzoet.github.io/browser-ai-games/): live playable examples.
+
+## About
+- [About Teo Argentieri](https://starvagant.com/en/about.html): almost ten years bridging business and technology, trainer.
+- [Versione italiana](https://starvagant.com/)
