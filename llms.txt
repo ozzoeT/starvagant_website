@@ -12,6 +12,7 @@
 ## Work
 - [Selected projects](https://starvagant.com/en/#work): LLM brand-visibility monitor, AI-persona interview simulator for HR, coding agent on a corporate LLM gateway, social video pipeline with human approval, computer-vision and data apps, arcade of 25+ AI-built web games.
 - [Browser AI Games](https://ozzoet.github.io/browser-ai-games/): live playable examples.
+- [ACUMIA](https://www.acumia.eu/): AI-persona training platform for HR and people managers (interview simulator with AI assessment).
 
 ## About
 - [About Teo Argentieri](https://starvagant.com/en/about.html): almost ten years bridging business and technology, trainer.
