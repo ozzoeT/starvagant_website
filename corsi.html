@@ -12,11 +12,12 @@
 <meta property="og:title" content="Scuola per esploratori · Corsi Starvagant">
 <meta property="og:description" content="Imparare l'AI con creatività, anche con pochi mezzi.">
 <meta property="og:url" content="https://starvagant.com/corsi.html">
-<meta name="theme-color" content="#1b1340">
+<meta name="theme-color" content="#f3f0e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121024" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("anim");setTimeout(function(){if(!window.svReady)d.classList.remove("anim")},3000)}})(document.documentElement)</script>
 <script type="application/ld+json">
@@ -47,13 +48,11 @@
 </script>
 </head>
 <body>
-<canvas id="stars" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Starvagant, home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><line x1="12" y1="7" x2="10" y2="3.5" stroke="#e9e4ff" stroke-width="1.6" stroke-linecap="round"/><circle cx="9.6" cy="3.2" r="2" fill="#fbbf24"/><circle cx="16" cy="18" r="11" fill="#fff"/><rect x="13" y="12" width="13" height="11" rx="5.5" fill="#7c3aed"/><path d="M16 15q2-1.6 4.5-1.2" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg>
-      Starvagant
+      <svg viewBox="0 0 32 32" aria-hidden="true"><line x1="12" y1="7" x2="10" y2="3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9.6" cy="3.2" r="2.2" fill="#e9a823"/><circle cx="16" cy="18" r="11" fill="currentColor"/><rect x="13" y="12" width="13" height="11" rx="5.5" fill="#6a4be0"/><path d="M16 15q2-1.6 4.5-1.2" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg><b>Starvagant</b><span class="label">studio · AI</span>
     </a>
     <button class="nav-toggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -73,8 +72,8 @@
   <section class="page-hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow reveal-hero">Corsi</span>
-        <h1 class="reveal-hero">Scuola per <span class="grad">esploratori</span></h1>
+        <span class="label reveal-hero">Corsi</span>
+        <h1 class="reveal-hero">Scuola per <span class="hl">esploratori</span></h1>
         <p class="reveal-hero">Imparare l'AI con creatività, anche con pochi mezzi. Ogni corso parte da un progetto vero, tuo o della tua squadra, e finisce con qualcosa che funziona. Durata, livello e formato si decidono insieme.</p>
         <div class="formats reveal-hero" style="margin-top:24px">
           <span><b>1:1 online</b> sessioni singole o pacchetti</span>
@@ -83,18 +82,18 @@
           <span><b>Percorsi</b> su misura</span>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true" style="max-width:360px;justify-self:center;width:100%">
+      <div class="hero-visual" aria-hidden="true">
       <img class="asteroid" src="/assets/asteroid.svg" alt="" width="300" height="250">
         <img class="mascot" src="/assets/astronaut.svg" alt="" width="230" height="217">
       </div>
     </div>
   </section>
 
-  <section style="padding-top:24px">
+  <section>
     <div class="wrap">
 
       <div class="track" id="primi-passi">
-        <div class="track-head reveal"><span class="emo">🚀</span><h2>Primi passi</h2><p>Per chi non ha mai scritto una riga di codice e vuole partire col piede giusto.</p></div>
+        <div class="track-head reveal"><span class="emo">R1</span><h2>Primi passi</h2><p>Per chi non ha mai scritto una riga di codice e vuole partire col piede giusto.</p></div>
         <div class="courses">
           <article class="course reveal"><h3>Vibe coding da zero: la tua prima app online</h3><p>Descrivi un'idea all'AI, la trasformi passo dopo passo in una pagina o un'app funzionante e la pubblichi gratis su internet.</p><p class="out">Porti a casa la tua app online, con un link da condividere.</p><div class="tags"><span>Base</span><span>Per tutti</span></div></article>
           <article class="course reveal"><h3>Parlare bene con l'AI</h3><p>Come dare contesto, spezzare un problema in passi, controllare le risposte e accorgersi quando l'AI sbaglia o inventa.</p><p class="out">Porti a casa un metodo e una raccolta di prompt riutilizzabili.</p><div class="tags"><span>Base</span><span>Per tutti</span></div></article>
@@ -103,7 +102,7 @@
       </div>
 
       <div class="track" id="creativita">
-        <div class="track-head reveal"><span class="emo">🎨</span><h2>Creatività con l'AI</h2><p>Per chi vuole giocare, raccontare e creare, con uno stile proprio e lontano dall'effetto "fatto in serie".</p></div>
+        <div class="track-head reveal"><span class="emo">R2</span><h2>Creatività con l'AI</h2><p>Per chi vuole giocare, raccontare e creare, con uno stile proprio e lontano dall'effetto "fatto in serie".</p></div>
         <div class="courses">
           <article class="course reveal"><h3>Crea il tuo videogioco nel browser</h3><p>Dall'idea al gioco giocabile in un unico file HTML: meccaniche, grafica, suoni, punteggi e controlli da tastiera o touch.</p><p class="out">Porti a casa un gioco online da far provare a tutti.</p><div class="tags"><span>Base</span><span>Creativi</span><span>Famiglie</span></div></article>
           <article class="course reveal"><h3>Voce, immagini e animazione con l'AI</h3><p>Narrazione e doppiaggio con sintesi vocale in locale (anche con la tua voce), immagini, sprite e piccole animazioni con uno stile coerente.</p><p class="out">Porti a casa un breve contenuto multimediale completo.</p><div class="tags"><span>Intermedio</span><span>Creativi</span><span>Content creator</span></div></article>
@@ -112,7 +111,7 @@
       </div>
 
       <div class="track" id="lavoro">
-        <div class="track-head reveal"><span class="emo">💼</span><h2>AI al lavoro</h2><p>Per professionisti, manager e team che vogliono risultati concreti sui processi di ogni giorno.</p></div>
+        <div class="track-head reveal"><span class="emo">R3</span><h2>AI al lavoro</h2><p>Per professionisti, manager e team che vogliono risultati concreti sui processi di ogni giorno.</p></div>
         <div class="courses">
           <article class="course reveal"><h3>Automatizza il lavoro ripetitivo con gli agenti</h3><p>Quali attività delegare a un agente, dove mettere l'approvazione umana e come misurare tempo risparmiato e costi.</p><p class="out">Porti a casa un primo flusso automatizzato su un tuo processo reale.</p><div class="tags"><span>Intermedio</span><span>Team</span><span>PMI</span></div></article>
           <article class="course reveal"><h3>Progettare AI personas per formazione e vendita</h3><p>Come costruire personaggi virtuali credibili, scenari realistici, criteri di valutazione e limiti etici.</p><p class="out">Porti a casa una persona testata e la sua griglia di valutazione.</p><div class="tags"><span>Intermedio</span><span>HR e L&amp;D</span><span>Vendite</span></div></article>
@@ -123,7 +122,7 @@
       </div>
 
       <div class="track" id="sviluppatori">
-        <div class="track-head reveal"><span class="emo">🛠️</span><h2>Per sviluppatori</h2><p>Per chi programma già e vuole lavorare con gli agenti senza perdere il controllo della qualità.</p></div>
+        <div class="track-head reveal"><span class="emo">R4</span><h2>Per sviluppatori</h2><p>Per chi programma già e vuole lavorare con gli agenti senza perdere il controllo della qualità.</p></div>
         <div class="courses">
           <article class="course reveal"><h3>Agenti di coding nel lavoro quotidiano</h3><p>Claude Code e strumenti simili: istruzioni di progetto, skill, hook, revisione del codice e test automatici, per restare in controllo.</p><p class="out">Porti a casa un setup pronto per il tuo repository.</p><div class="tags"><span>Avanzato</span><span>Sviluppatori</span></div></article>
           <article class="course reveal"><h3>Costruire agenti: tool use, MCP e human-in-the-loop</h3><p>Progettare agenti che usano strumenti, collegarli ai tuoi sistemi via MCP, valutarli e renderli sicuri.</p><p class="out">Porti a casa un agente funzionante collegato ai tuoi strumenti.</p><div class="tags"><span>Avanzato</span><span>Sviluppatori</span></div></article>
@@ -132,7 +131,7 @@
       </div>
 
       <div class="track" id="ragazzi">
-        <div class="track-head reveal"><span class="emo">🧒</span><h2>Ragazzi e scuole</h2><p>Laboratori pratici per scuole, centri estivi e famiglie: si impara creando.</p></div>
+        <div class="track-head reveal"><span class="emo">R5</span><h2>Ragazzi e scuole</h2><p>Laboratori pratici per scuole, centri estivi e famiglie: si impara creando.</p></div>
         <div class="courses">
           <article class="course reveal"><h3>Il mio primo videogioco</h3><p>Laboratorio di una mattina: ogni ragazzo inventa un gioco, lo costruisce con l'AI e lo prova con i compagni.</p><p class="out">Portano a casa un gioco online da mostrare in famiglia.</p><div class="tags"><span>Base</span><span>Scuole</span><span>Centri estivi</span></div></article>
           <article class="course reveal"><h3>Matematica e logica giocando</h3><p>Si progettano mini-giochi che allenano calcolo, logica e ragionamento, e si scopre che la matematica serve a costruire cose.</p><p class="out">Portano a casa un gioco educativo fatto da loro.</p><div class="tags"><span>Base</span><span>Scuole</span></div></article>
@@ -140,11 +139,7 @@
         </div>
       </div>
 
-      <div class="contact-box reveal" style="text-align:center">
-        <h2>Non trovi la tua rotta?</h2>
-        <p style="color:var(--muted);max-width:60ch;margin:0 auto 24px">I corsi sono un punto di partenza: li combiniamo e li adattiamo al tuo livello, al tuo progetto e al tempo che hai.</p>
-        <a class="btn" href="/#contatti">Chiedi un percorso su misura</a>
-      </div>
+      <div class="cta-band reveal"><div><h2>Non trovi la tua rotta?</h2><p>I corsi sono un punto di partenza: li combiniamo e li adattiamo al tuo livello, al tuo progetto e al tempo che hai.</p></div><a class="btn" href="/#contatti">Chiedi un percorso su misura</a></div>
     </div>
   </section>
 </main>

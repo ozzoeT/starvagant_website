@@ -5,14 +5,12 @@ Sito statico bilingue (IT in `/`, EN in `/en/`). Niente build: HTML + `assets/st
 Pagine: home, corsi (`corsi.html` / `en/courses.html`), chi sono, privacy.
 
 ## Tema e librerie
-- Tema "spazio viola", unico e scuro. I colori sono variabili CSS in cima a `assets/style.css`.
-- **Stile illustrazioni "Paper Cut"** (lo stesso dei video): carta ritagliata con bordo irregolare che cambia forma lentamente, ombre a strati, grana leggera; nessun contorno.
-  - `assets/astronaut.svg`: l'astronauta in triciclo (ruote, ondeggiamento, bandierina, sbuffi di polvere); le animazioni si fermano con "riduci movimento".
-  - `assets/asteroid.svg`: l'asteroide con cristalli di ametista su cui pedala nell'hero.
-  - `assets/rock-1..3.svg`, `assets/satellite.svg`: frammenti e satelliti che fluttuano sullo sfondo e seguono piano il mouse (`assets/main.js`).
-- **Sfondo**: nebulose a gradiente morbido + campo stellare su canvas, entrambi in `assets/main.js`.
-- **GSAP 3.12.5 + ScrollTrigger** da cdnjs: entrata dell'hero, comparsa delle sezioni allo scroll, astronauta che "pedala via". Se il CDN non risponde il sito resta completo e statico.
-- Font: Space Grotesk (titoli) e Inter (testo) da Google Fonts.
+- **Impianto "manuale di volo"**, lo stesso del sito VELS: carta chiara, sezioni numerate (§01…§08) con colonna di etichette a sinistra, griglie a filo sottile, etichette in monospazio, bottoni squadrati. Tema chiaro e scuro automatico (`prefers-color-scheme`); tutti i colori sono variabili in cima a `assets/style.css`.
+- **Carta colorata**: ogni servizio, rotta di corso e progetto ha un colore (`--violet`, `--coral`, `--amber`, `--teal`, `--sky`, `--pink`) passato come `--c` sull'elemento. Il testo sopra un colore pieno usa `--on-c`.
+- **Gli oblò**: lo spazio (campo stellare su canvas, nebulose, astronauta, asteroide, satelliti) vive solo nei pannelli scuri — l'hero, il blocco contatti e l'illustrazione delle pagine interne — non più su tutta la pagina.
+- **Stile illustrazioni "Paper Cut"** (lo stesso dei video): `assets/astronaut.svg`, `asteroid.svg`, `rock-1..3.svg`, `satellite.svg`; nell'hero i satelliti e i frammenti seguono piano il mouse (`assets/main.js`).
+- **GSAP 3.12.5 + ScrollTrigger** da cdnjs: entrata dell'hero e comparsa delle sezioni. Se il CDN non risponde il sito resta completo e statico.
+- Font: Archivo (variabile in larghezza, titoli e testo) e IBM Plex Mono (etichette) da Google Fonts.
 
 ## Anteprima locale
 ```bash
